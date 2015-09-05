@@ -14,13 +14,13 @@ Common Examples:
 <br><br>
  - _**Runtime Consistency**_: Processes and their data are consistently represented regardless of the configuration of the host system. The "runtime" will be the same set of binaries and configuration regardless of where it is being run, providing optimal consistency and reproducibility.
 <br><br>
- - _**Administration Consistency**_: Docker provides a consistent cli and [api](https://docs.docker.com/reference/api/docker_remote_api_v1.20/) for running processes, defining resource constraints and managing data. Regardless of the distribution or version of linux you may be running, the commands will be the same across a single version of docker (and for the most part, remain consistent and compatible across multiple versions of docker).
+ - _**Administration Consistency**_: Docker provides a consistent [CLI](https://docs.docker.com/reference/commandline/cli/) and [API](https://docs.docker.com/reference/api/docker_remote_api_v1.20/) for running processes, defining resource constraints and managing data. Regardless of the distribution or version of linux you may be running, the commands will be the same across a single version of docker (and for the most part, remain consistent and compatible across multiple versions of docker).
 <br><br>
 
 ##At a Low level (Building and Running)
 
 ###Docker Image-
-
+[[images/docker-layers-1.png|width=350px]]  [[images/docker-layers-2.png|width=350px]]
 ###Docker Build-
 
 ###Docker Container-
