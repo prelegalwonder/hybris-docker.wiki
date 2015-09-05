@@ -10,7 +10,7 @@ Common Examples:
 <br><br>
 
 **The advantages and appeal of Docker over traditional computing and server methods are:**
- - _**Configuration Portability**_: You can define a process once, and share that process with anyone who is running docker and they will be able to easily be able to reproduce what you have shared. 
+ - _**Configuration Portability**_: You can define a process once, and share that process with anyone who is running docker and they will be able to easily reproduce what you have shared. 
 <br><br>
  - _**Runtime Consistency**_: Processes and their data are consistently represented regardless of the configuration of the host system. The "runtime" will be the same set of binaries and configuration regardless of where it is being run, providing optimal consistency and reproducibility.
 <br><br>
